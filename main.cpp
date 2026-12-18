@@ -1,3 +1,5 @@
+
+
 #include <iostream>
 #include <string>
 #include <map>
@@ -6,10 +8,19 @@
 
 using namespace std;
 
+//Zanfina-Data and Hashing
 
-
-// Zanfina - Data and Hashing
-
+struct User {
+	size_t passwordHash;
+	bool twoFactorEnabled;
+	string oneTimeCode; //demo value
+};
+using Database = map<string, User>;
+//Step:"Hash entered password" (std: :hash is for demo only,not secure)
+size_t hashPassword(const string&password)
+{
+return hash<string>{}(password);
+}
 
 
 
