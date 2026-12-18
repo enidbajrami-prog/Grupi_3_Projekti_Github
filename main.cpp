@@ -8,7 +8,7 @@ using namespace std;
 
 
 
-// Zanfina
+// Zanfina - Data and Hashing
 
 
 
@@ -20,7 +20,7 @@ using namespace std;
 
 
 
-//Fisniku
+//Fisniku - Auth
 
 
 
@@ -30,7 +30,7 @@ using namespace std;
 
 
 
-// Fjolla
+// Fjolla - 2FA & Sessions
 
 
 
@@ -46,7 +46,7 @@ using namespace std;
 
 
 
-// Enidi
+// Enidi - Rrjedha Kryesore, user input & lockout
 
 
 
