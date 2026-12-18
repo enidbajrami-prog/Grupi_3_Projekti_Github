@@ -54,7 +54,7 @@ Database loadUsers() {
 
 
 // Fjolla - 2FA & Sessions
-
+//2FA-verifikon kodin,krijon session te ri dhe e kthen tek perdoruesi
 bool twoFactorEnabled(const Database& db, const string& username) {
     auto it = db.find(username);
     return it != db.end() && it->second.twoFactorEnabled;
@@ -66,6 +66,7 @@ bool codeValid(const Database& db,
                const string& code) {
     auto it = db.find(username);
     return it != db.end() && code == it->second.oneTimeCode;
+
 }
  
 // Step: "Create session"
