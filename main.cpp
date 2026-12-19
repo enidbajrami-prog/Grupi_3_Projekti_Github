@@ -44,6 +44,10 @@ Database loadUsers() {
 
 
 //Fisniku - Auth
+bool userExists(const Database& db, const string& username) {
+	return db.find(username) != db.end();
+}
+
 
 
 
