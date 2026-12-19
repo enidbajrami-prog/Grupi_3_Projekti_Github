@@ -48,7 +48,13 @@ bool userExists(const Database& db, const string& username) {
 	return db.find(username) != db.end();
 }
 
-
+bool passwordMatches(const Database& db, const string& username, const string& password) {
+	auto it = db.find(username);
+	if (it == db.end()) 
+		return false;
+	
+	return hashPassword(password) == it->second.passwordHash;
+}
 
 
 // ||||||||||||||||||||||||||||||||||
